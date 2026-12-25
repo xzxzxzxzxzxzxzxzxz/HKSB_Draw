@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>大傻杯 BP</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app" class="stage">
+      <!-- 赛前信息录入层 -->
+      <div id="prematch-layer" class="layer"></div>
+
+      <!-- 主 BP 页面 -->
+      <div id="bp-page" class="bp-page">
+        <!-- 上方白色区域 -->
+        <header class="top-area">
+          <div id="status-bar" class="status-bar"></div>
+          <div class="history-wrap">
+            <div id="history-sur" class="history-col history-sur"></div>
+            <div id="history-hun" class="history-col history-hun"></div>
+          </div>
+        </header>
+
+        <!-- 下方深色 BP 区域 -->
+        <main class="bottom-area">
+          <div id="cards-row" class="cards-row">
+            <div class="card-slot" data-slot="sur-0"></div>
+            <div class="card-slot" data-slot="sur-1"></div>
+            <div class="card-slot" data-slot="sur-2"></div>
+            <div class="card-slot" data-slot="sur-3"></div>
+            <div class="card-slot card-slot-hun" data-slot="hun-0"></div>
+          </div>
+        </main>
+      </div>
+
+      <!-- 通用浮层：角色选择 / 编辑 Ban / 确认等 -->
+      <div id="modal-layer" class="layer hidden"></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
