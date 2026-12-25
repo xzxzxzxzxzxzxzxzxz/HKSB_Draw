@@ -24,7 +24,7 @@ export function renderStatusBar({
     </div>
 
     <div class="status-center">
-      <span class="status-matchup">${surTeam} 求生 vs ${hunTeam} 监管</span>
+      <span class="status-matchup">求生 ${surTeam} vs ${hunTeam} 监管</span>
       ${
         canSwitchSide
           ? `<button class="switch-btn" type="button" data-action="switch-side">切换阵营</button>`

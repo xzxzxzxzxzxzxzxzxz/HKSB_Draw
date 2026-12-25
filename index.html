@@ -13,7 +13,17 @@
 
       <!-- 主 BP 页面 -->
       <div id="bp-page" class="bp-page">
-        <!-- 上方白色区域 -->
+        <!-- 底层循环背景视频：从最下方锚定，铺满整个页面 -->
+        <video
+          class="page-bg-video"
+          src="/assets/bpui/background2.mp4"
+          autoplay
+          muted
+          loop
+          playsinline
+        ></video>
+
+        <!-- 上方区域：透明，露出视频 -->
         <header class="top-area">
           <div id="status-bar" class="status-bar"></div>
           <div class="history-wrap">
@@ -22,7 +32,7 @@
           </div>
         </header>
 
-        <!-- 下方深色 BP 区域 -->
+        <!-- 下方深色 BP 角色区：bp_bg.jpg 在视频图层上面 -->
         <main class="bottom-area">
           <div id="cards-row" class="cards-row">
             <div class="card-slot" data-slot="sur-0"></div>

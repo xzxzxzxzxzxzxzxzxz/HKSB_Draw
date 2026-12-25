@@ -50,18 +50,36 @@ html, body {
 }
 .layer.hidden { display: none; }
 
-/* 上方白色区：占 3/5（60%） */
+/* 底层循环视频：从页面最下方锚定铺满 */
+.page-bg-video {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  object-fit: cover;
+  object-position: bottom center;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* 上方区域：占 3/5（60%），透明露出视频 */
 .top-area {
   position: relative;
+  z-index: 1;
   height: 60%;
   min-height: 0;
-  background: #fff;
+  background: transparent;
   padding: 8px 18px 10px;
   display: flex;
   flex-direction: column;
+  overflow: hidden;
 }
 
 .status-bar {
+  position: relative;
+  z-index: 1;
   height: 44px;
   display: flex;
   align-items: center;
@@ -69,7 +87,8 @@ html, body {
   gap: 8px;
   padding: 0 6px;
   font-size: 20px;
-  color: var(--text-dark);
+  color: #fff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
   font-weight: 600;
   flex-shrink: 0;
 }
@@ -89,7 +108,7 @@ html, body {
   font-size: 20px;
   font-weight: 700;
 }
-.status-sep { color: #aaa; }
+.status-sep { color: rgba(255, 255, 255, 0.7); }
 
 .switch-btn,
 .confirm-btn {
@@ -101,6 +120,7 @@ html, body {
   font-size: 14px;
   font-weight: 700;
   cursor: pointer;
+  text-shadow: none;
 }
 .confirm-btn:disabled,
 .switch-btn:disabled {
@@ -110,11 +130,14 @@ html, body {
 
 .reroll-info {
   font-size: 14px;
-  color: #555;
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85);
   font-weight: 500;
 }
 
 .history-wrap {
+  position: relative;
+  z-index: 1;
   flex: 1;
   display: flex;
   justify-content: space-between;
@@ -147,7 +170,8 @@ html, body {
   flex-shrink: 0;
   font-size: 14px;
   font-weight: 700;
-  color: #333;
+  color: #fff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
 }
 
 .ban-boxes {
@@ -159,7 +183,7 @@ html, body {
 .ban-box {
   width: 46px;
   height: 46px;
-  border: 1px solid #444;
+  border: 1px solid rgba(255, 255, 255, 0.65);
   background: #111;
   padding: 0;
   cursor: pointer;
@@ -176,9 +200,10 @@ html, body {
   display: block;
 }
 
-/* 下方深色 BP 区：占 2/5（40%） */
+/* 下方深色 BP 区：占 2/5（40%），bp_bg 图层在视频上面 */
 .bottom-area {
   position: relative;
+  z-index: 2;
   height: 40%;
   flex: none;
   min-height: 0;
@@ -189,6 +214,7 @@ html, body {
 .cards-row {
   position: absolute;
   inset: 0;
+  z-index: 1;
   display: flex;
   align-items: stretch;
 }
