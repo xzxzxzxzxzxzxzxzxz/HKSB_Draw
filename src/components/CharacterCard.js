@@ -13,7 +13,7 @@ export function renderCharacterCard({
 
   const halfDir = faction === 'sur' ? '/assets/surHalf/' : '/assets/hunHalf/';
   const portraitHtml = isDrawn
-    ? `<img class="char-portrait" src="${halfDir}${name}.png" alt="${name}" draggable="false" />`
+    ? `<img class="char-portrait" src="${halfDir}${name}.webp" alt="${name}" draggable="false" />`
     : '';
 
   const nameHtml = `<div class="char-name">${isDrawn ? name : ''}</div>`;

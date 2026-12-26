@@ -13,7 +13,7 @@ export function renderHistoryPanel({ gameCount, surHistory, hunHistory }) {
         <button class="ban-box ${name ? 'filled' : ''}" type="button"
           data-action="edit-ban" data-side="sur" data-game="${g}" data-index="${i}"
           title="${name ? `Game ${g} 求生 Ban：${name}（点击修改）` : `Game ${g} 求生 Ban 空位（点击编辑）`}">
-          ${name ? `<img src="/assets/surHeader/${name}.png" alt="${name}" draggable="false" />` : ''}
+          ${name ? `<img src="/assets/surHeader/${name}.webp" alt="${name}" draggable="false" />` : ''}
         </button>
       `;
     }
@@ -23,7 +23,7 @@ export function renderHistoryPanel({ gameCount, surHistory, hunHistory }) {
       <button class="ban-box ${hunName ? 'filled' : ''}" type="button"
         data-action="edit-ban" data-side="hun" data-game="${g}" data-index="0"
         title="${hunName ? `Game ${g} 监管 Ban：${hunName}（点击修改）` : `Game ${g} 监管 Ban 空位（点击编辑）`}">
-        ${hunName ? `<img src="/assets/hunHeader/${hunName}.png" alt="${hunName}" draggable="false" />` : ''}
+        ${hunName ? `<img src="/assets/hunHeader/${hunName}.webp" alt="${hunName}" draggable="false" />` : ''}
       </button>
     `;
 

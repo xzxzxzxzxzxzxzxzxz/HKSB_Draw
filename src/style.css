@@ -208,7 +208,7 @@ html, body {
   flex: none;
   min-height: 0;
   overflow: hidden;
-  background: #0d0f12 url('/assets/bpui/bp_bg.jpg') center / cover no-repeat;
+  background: #0d0f12 url('/assets/bpui/bp_bg.webp') center / cover no-repeat;
 }
 
 .cards-row {

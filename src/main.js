@@ -173,7 +173,7 @@ function openSlotPicker(slot) {
           .map(
             (r) => `
           <button class="role-item" type="button" data-action="pick-role" data-role="${r.name}">
-            <img src="/assets/${faction === 'sur' ? 'surHeader' : 'hunHeader'}/${r.name}.png" alt="${r.name}" />
+            <img src="/assets/${faction === 'sur' ? 'surHeader' : 'hunHeader'}/${r.name}.webp" alt="${r.name}" />
             <span>${r.name}</span>
           </button>`
           )
@@ -226,7 +226,7 @@ function openBanPicker({ poolKey, game, index, faction }) {
             (r) => `
           <button class="role-item ${r.name === currentRole ? 'active' : ''}" type="button"
             data-action="pick-ban" data-role="${r.name}">
-            <img src="/assets/${faction === 'sur' ? 'surHeader' : 'hunHeader'}/${r.name}.png" alt="${r.name}" />
+            <img src="/assets/${faction === 'sur' ? 'surHeader' : 'hunHeader'}/${r.name}.webp" alt="${r.name}" />
             <span>${r.name}</span>
           </button>`
           )
